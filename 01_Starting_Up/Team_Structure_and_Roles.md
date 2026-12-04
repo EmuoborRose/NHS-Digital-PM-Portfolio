@@ -6,57 +6,49 @@
 **Note:** Simulated project. All people, job titles and organisations are fictional.
 
 ## 1. Tailoring note
-This is a small simulated project. One person (the Project Manager) also covers Project Support and Team Manager duties. Project Board and assurance roles are simulated using fictional job titles.
+This is a small simulated project. The Project Manager also covers Project Support and Team Manager duties. Project Board and assurance roles are simulated using fictional job titles.
 
-## 2. Project management team structure
+## 2. Team structure
 
 ```mermaid
 flowchart TD
-    CD["Corporate or Programme Management: ICB Digital Transformation Programme"]
-    PB["Project Board"]
-    EX["Executive: Director of Digital Transformation"]
-    SU["Senior User: Head of Community Neurology Services"]
-    SS["Senior Supplier: Digital Delivery Lead"]
-    PA["Project Assurance: Clinical Safety Officer and Information Governance Lead"]
+    CP["ICB Digital Transformation Programme"]
+    PB["Project Board: Executive, Senior User, Senior Supplier"]
+    PA["Project Assurance"]
     PM["Project Manager"]
-    CA["Change Authority: Project Board"]
+    TM["Team Manager"]
     PS["Project Support"]
-    TM["Team Manager: Prototype and Analysis Team"]
 
-    CD --> PB
-    PB --- EX
-    PB --- SU
-    PB --- SS
+    CP --> PB
     PB --> PM
     PA -.-> PB
-    PM --> PS
     PM --> TM
-    CA -.-> PM
+    PM --> PS
 ```
 
-## 3. Appointments
+## 3. Roles and responsibilities
 
-| Role | Fictional job title | Appointed by | Status |
-|---|---|---|---|
-| Executive | Director of Digital Transformation | ICB Digital Transformation Programme | Appointed |
-| Senior User | Head of Community Neurology Services | Executive | Appointed |
-| Senior Supplier | Digital Delivery Lead | Executive | Appointed |
-| Project Manager | Project Manager (portfolio owner) | Executive | Appointed |
-| Project Assurance | Clinical Safety Officer; Information Governance Lead | Project Board | To be confirmed |
-| Change Authority | Project Board | Project Board | Appointed |
-| Team Manager | Prototype and Analysis Lead | Project Manager | To be confirmed |
-| Project Support | Project Manager (combined role) | Project Manager | Appointed |
+| Role | Fictional job title | Main responsibilities |
+|---|---|---|
+| Executive | Director of Digital Transformation | Owns the project and Business Case. Chairs the Project Board. Makes key decisions. |
+| Senior User | Head of Community Neurology Services | Speaks for clinicians, patients and carers. Agrees requirements. Confirms the product meets user needs. |
+| Senior Supplier | Digital Delivery Lead | Represents those who design and build the product. Responsible for product quality and technical advice. |
+| Project Manager | Project Manager (portfolio owner) | Runs the project day to day within agreed tolerances. Prepares plans, logs and reports. Manages risks, issues and change. |
+| Project Assurance | Clinical Safety Officer and Information Governance Lead | Independently checks the project. Advises on clinical safety, data protection and equality. |
+| Change Authority | Project Board | Decides on requests for change. Protects the project from uncontrolled scope growth. |
+| Team Manager | Prototype and Analysis Lead | Produces the specialist products in agreed work packages. Reports progress to the Project Manager. |
+| Project Support | Project Manager (combined role) | Administration, filing and keeping the registers and logs up to date. |
 
-## 4. Role descriptions
+## 4. Appointments
 
-### Executive
-- Owns the project and is ultimately accountable for its success
-- Owns the Business Case and makes sure the project stays worthwhile
-- Chairs the Project Board and makes key decisions
-- Appoints the Project Manager and agrees tolerances
+| Role | Appointed by | Status |
+|---|---|---|
+| Executive | ICB Digital Transformation Programme | Appointed |
+| Senior User | Executive | Appointed |
+| Senior Supplier | Executive | Appointed |
+| Project Manager | Executive | Appointed |
+| Project Assurance | Project Board | To be confirmed |
+| Team Manager | Project Manager | To be confirmed |
 
-### Senior User
-- Speaks for those who will use the system: clinicians, patients and carers
-- Provides user resources and agrees requirements
-- Confirms the project product meets user needs and quality criteria
-- Is
+## 5. Representing patients and carers
+The Senior User role represents clinicians, patients and carers. Their views will be gathered through fictional personas and scenarios and recorded in the stakeholder register during Initiating.
